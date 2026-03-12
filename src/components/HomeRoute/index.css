@@ -1,0 +1,28 @@
+.home-container {
+  background-color: #000008;
+  padding-bottom: 20px;
+  color: aliceblue;
+  display: flex;
+  justify-content: space-between;
+}
+.home-image {
+  height: 500px;
+  width: 500px;
+}
+.home-description-container {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 20px;
+
+  align-items: center;
+}
+.jobs-description-container {
+  width: 500px;
+}
+.button-1 {
+  background-color: blue;
+  color: aliceblue;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}

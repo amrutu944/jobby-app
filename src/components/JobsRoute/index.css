@@ -1,0 +1,169 @@
+.home-container {
+  background-color: black;
+
+  color: white;
+  margin: 0px;
+  padding: 5px;
+  padding-left: 80px;
+  padding-right: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+body {
+  margin: 0px;
+}
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  height: 160px;
+  width: 250px;
+  background-size: cover;
+  border-radius: 10px;
+  padding-top: 1px;
+  color: black;
+}
+.profile-figure-container {
+  height: 50px;
+  width: 50px;
+  font-size: 18px;
+  border-radius: 50%;
+  margin: 0px;
+  text-align: center;
+  background-color: #fbbf24;
+}
+.rahul-heading {
+  color: #b6c5ff;
+  font-size: 20px;
+  margin: 0px;
+}
+p {
+  font-size: 15px;
+}
+.horizontal-line {
+  color: #b6c5ff;
+}
+.input {
+  margin-right: 5px;
+}
+.label {
+  cursor: pointer;
+}
+.search-input {
+  background-color: transparent;
+
+  color: white;
+  margin-right: 3px;
+  margin-left: 20px;
+  outline: none;
+  border: none;
+  width: 180px;
+}
+.search-icon {
+  color: white;
+  cursor: pointer;
+}
+.jobs-input-container {
+  border: 1px solid white;
+
+  display: flex;
+  justify-content: center;
+  width: 210px;
+  margin-left: 80px;
+  padding: 3px;
+  margin-bottom: 10px;
+}
+.profile-image {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+
+.card {
+  margin-left: 20px;
+  background-color: #202020;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  width: 100%;
+  box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.1);
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.app-heading-rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.app-image {
+  height: 60px;
+  width: 60px;
+  margin-right: 15px;
+}
+
+.card-heading {
+  color: white;
+  font-size: 22px;
+  margin: 0;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.star {
+  color: #fbbf24;
+  margin-right: 6px;
+}
+
+.rating {
+  color: white;
+  font-size: 16px;
+}
+
+.location-shop-salary-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.location-shop-container {
+  display: flex;
+  align-items: center;
+  color: #cbd5e1;
+}
+
+.location-icon {
+  color: white;
+  margin-right: 5px;
+}
+
+.freelance {
+  margin-left: 15px;
+  color: #cbd5e1;
+}
+
+.salary-heading {
+  color: white;
+  font-size: 20px;
+  margin: 0;
+}
+
+.description-heading {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #cbd5e1;
+  line-height: 1.5;
+  font-size: 15px;
+}
+.button {
+  border: none;
+  background-color: transparent;
+  width: auto;
+}

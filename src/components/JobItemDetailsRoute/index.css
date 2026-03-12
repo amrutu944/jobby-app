@@ -1,0 +1,157 @@
+.job-item-details-container {
+  background-color: #000;
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Roboto';
+}
+
+.card {
+  background-color: #1a1a1a;
+  width: 90%;
+  max-width: 900px;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.job-heading-rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.job-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  margin-right: 20px;
+  background-color: #222;
+}
+
+.job-heading {
+  font-size: 24px;
+  margin: 0;
+  color: #e6e6e6;
+}
+
+.job-rating-container {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.star {
+  color: #fbbf24;
+  margin-right: 6px;
+}
+
+.rating {
+  color: #dcdcdc;
+}
+
+.job-location-shop-container {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.location-icon {
+  font-size: 20px;
+  color: #a5b4fc;
+}
+
+.location,
+.freelance {
+  color: #cacaca;
+}
+
+.job-salary-heading {
+  color: #a1d6ff;
+  margin-top: 10px;
+}
+
+.horizontal-line {
+  border: none;
+  border-top: 1px solid #2f2f2f;
+  margin: 25px 0;
+}
+
+.description-heading {
+  font-size: 22px;
+  color: #e6e6e6;
+}
+
+.description {
+  color: #d0d0d0;
+  line-height: 1.6;
+}
+
+.visit-link {
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.skills-heading {
+  font-size: 22px;
+  color: #e6e6e6;
+}
+
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.skill-item {
+  background-color: #111;
+  padding: 12px 18px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #222;
+}
+
+.skill-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.skill-text {
+  font-size: 16px;
+  color: #f0f0f0;
+}
+
+.life-container {
+  margin-top: 40px;
+}
+
+.life-heading {
+  font-size: 22px;
+  color: #e6e6e6;
+}
+
+.life-sub {
+  display: flex;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.life-description {
+  width: 60%;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.life-image {
+  width: 40%;
+  border-radius: 10px;
+  background-color: #222;
+}
